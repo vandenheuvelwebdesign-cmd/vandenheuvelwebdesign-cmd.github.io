@@ -20,5 +20,5 @@ No public customer reviews were found for this exact business. “T&A Stump Grin
 
 - Business website: https://talandscaping.weebly.com/
 - Phone, email, services, and service-area towns from the business listing used for this preview
-- Hours: none published; the hours table says “Call to confirm hours”
+- Hours: none published; the hours table says “Hours TBD (owner to confirm)”
 - Map: service-area embed for Wyckoff, NJ (`https://www.google.com/maps?q=Wyckoff+NJ&output=embed`). No street address exists, so the page does not offer storefront directions.

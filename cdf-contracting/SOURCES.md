@@ -3,7 +3,7 @@
 ## Business facts
 - Name, owner, phone, email, story, services, and town: https://cdfcontracting.weebly.com/
 - Located in East Northport, New York. No street address is published. Map is town-level only.
-- Hours: none published. Page says call to confirm hours.
+- Hours: none published. Page says “Hours TBD (owner to confirm).”
 - Years in business: “serving Long Island for 10 years” and owner “20 years of experience,” as stated on the site.
 
 ## Photos

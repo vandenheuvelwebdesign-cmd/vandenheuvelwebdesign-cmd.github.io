@@ -3,7 +3,7 @@
 ## Business facts
 - Name, address, phone, fax, email, and services: https://musaauto.weebly.com/
 - Address used: 1039 39th Street, Brooklyn, NY 11219 (the shop’s own site). Some listings show 1201 39th St with the same phone.
-- Hours: none published on the business site. Page says “Call for hours.”
+- Hours: none published on the business site. Page says “Hours TBD (owner to confirm).”
 - Phone note: ask for Musa.
 
 ## Photos
