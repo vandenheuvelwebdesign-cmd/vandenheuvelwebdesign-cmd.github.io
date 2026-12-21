@@ -315,6 +315,31 @@ body.nav-open { overflow: hidden; }
   .preview-strip, .call-bar, .nav-toggle, .map-frame { display: none !important; }
 }
 
+.hero-sample-note {
+  display: inline-block;
+  margin: -0.35rem 0 0.85rem;
+  padding: 0.34rem 0.7rem;
+  border: 1px solid rgba(217, 179, 16, 0.75);
+  background: rgba(7, 40, 62, 0.55);
+  color: #f6e7a4;
+  font-size: 0.86rem;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+
+.section-head:has(+ .photo-note) { margin-bottom: 0.95rem; }
+
+.photo-note {
+  margin: 0 0 1.6rem;
+  max-width: 68ch;
+  padding: 0.85rem 1rem;
+  background: var(--ice);
+  border: 1px solid var(--line);
+  color: var(--ink);
+  font-weight: 650;
+  line-height: 1.45;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .reveal, .js .reveal { opacity: 1; transform: none; transition: none; }

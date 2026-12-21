@@ -310,3 +310,18 @@ a { color: var(--red); text-underline-offset: 0.16em; }
   .call-bar .btn-call { background: #fff; color: var(--red); }
   body { padding-bottom: 4.4rem; }
 }
+
+.section-lead:has(+ .photo-note) {
+  margin-bottom: 0.95rem;
+}
+
+.photo-note {
+  margin: 0 0 1.6rem;
+  max-width: 68ch;
+  padding: 0.85rem 1rem;
+  background: var(--cream);
+  border: 1px solid var(--line);
+  color: var(--text);
+  font-weight: 650;
+  line-height: 1.45;
+}

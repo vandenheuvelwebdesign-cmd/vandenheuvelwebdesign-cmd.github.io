@@ -655,6 +655,22 @@ h2 {
   }
 }
 
+.section-head:has(+ .photo-note) {
+  margin-bottom: 0.95rem;
+}
+
+.photo-note {
+  margin: 0 0 1.6rem;
+  max-width: 68ch;
+  padding: 0.85rem 1rem;
+  background: var(--white);
+  border: 1px solid var(--line);
+  color: var(--ink);
+  font-weight: 650;
+  line-height: 1.45;
+  box-shadow: 0 8px 18px rgba(31, 78, 121, 0.08);
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;

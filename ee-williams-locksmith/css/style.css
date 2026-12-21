@@ -310,4 +310,37 @@ a { color: var(--ink); text-underline-offset: 0.16em; }
   .call-bar a { color: var(--ink); text-decoration: none; font-weight: 800; }
   .call-bar .btn-call { background: var(--ink); color: var(--gold); }
   body { padding-bottom: 4.4rem; }
+  .hero-sample-note {
+    position: absolute;
+    top: 0.85rem;
+    left: 0;
+    z-index: 3;
+    margin: 0;
+  }
+}
+
+.hero-sample-note {
+  display: inline-block;
+  margin: -0.2rem 0 0.95rem;
+  padding: 0.32rem 0.7rem;
+  border: 1px solid rgba(212, 160, 23, 0.75);
+  background: rgba(17, 24, 39, 0.55);
+  color: #f8e7b0;
+  font-size: 0.86rem;
+  font-weight: 700;
+}
+
+.section-lead:has(+ .photo-note) {
+  margin-bottom: 0.95rem;
+}
+
+.photo-note {
+  margin: 0 0 1.6rem;
+  max-width: 68ch;
+  padding: 0.85rem 1rem;
+  background: #fff;
+  border: 1px solid var(--line);
+  color: var(--text);
+  font-weight: 650;
+  line-height: 1.45;
 }

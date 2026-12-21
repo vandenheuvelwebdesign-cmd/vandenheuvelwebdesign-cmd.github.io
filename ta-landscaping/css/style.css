@@ -669,3 +669,31 @@ a {
     padding-bottom: 4.4rem;
   }
 }
+
+.hero-sample-note {
+  display: inline-block;
+  margin: -0.25rem 0 0.95rem;
+  padding: 0.34rem 0.8rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.16);
+  border: 1px solid rgba(255, 255, 255, 0.34);
+  color: #fff;
+  font-size: 0.86rem;
+  font-weight: 700;
+}
+
+.section-lead:has(+ .photo-note) {
+  margin-bottom: 0.95rem;
+}
+
+.photo-note {
+  margin: 0 0 1.6rem;
+  max-width: 68ch;
+  padding: 0.85rem 1rem;
+  background: var(--bg-soft);
+  border: 1px solid #c5d9b0;
+  border-radius: 0.95rem;
+  color: var(--text);
+  font-weight: 650;
+  line-height: 1.45;
+}
