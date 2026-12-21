@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Youngs Auto Body Inc. · Trenton, NJ</title>
+  <meta name="description" content="Youngs Auto Body Inc. is an auto body shop at 43 Hovey Ave, Trenton, NJ. Call (609) 586-3810.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Karla:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%236b1d2a'/%3E%3Cpath d='M6 20h20l-2-7H8l-2 7z' fill='%23f0e6d8'/%3E%3C/svg%3E">
+  <style>
+    :root {
+      --wine: #6b1d2a;
+      --steel: #4d5963;
+      --fog: #e7e2da;
+      --cream: #eef1f3;
+      --ink: #241c1c;
+      --muted: #5b5150;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    body { margin: 0; font-family: Karla, sans-serif; background: var(--cream); color: var(--ink); line-height: 1.6; }
+    ::selection { background: #e4c8cc; }
+    :focus-visible { outline: 3px solid var(--wine); outline-offset: 3px; }
+    a { color: var(--wine); }
+    .ribbon { background: #3d1219; color: #f3e6e4; text-align: center; font-size: 0.86rem; padding: 0.55rem 1rem; }
+    .ribbon a { color: #f0c9a0; }
+    .wrap { width: min(980px, calc(100% - 2rem)); margin-inline: auto; }
+    header { padding: 1.2rem 0; border-bottom: 1px solid #d8cfc4; }
+    .nav { display: flex; justify-content: space-between; align-items: center; }
+    .logo { text-decoration: none; color: var(--ink); font-family: Archivo, sans-serif; font-weight: 800; }
+    nav a { margin-left: 1rem; color: var(--steel); text-decoration: none; font-weight: 700; }
+    .hero { padding: 4rem 0 3rem; }
+    h1, h2 { font-family: Archivo, sans-serif; letter-spacing: -0.03em; margin: 0; line-height: 1.05; }
+    h1 { font-size: clamp(2.6rem, 7vw, 5rem); max-width: 12ch; }
+    .hero p { max-width: 42ch; font-size: 1.15rem; color: var(--muted); }
+    .phone {
+      display: inline-block; margin-top: 1rem; background: var(--wine); color: white;
+      text-decoration: none; padding: 0.85rem 1.2rem; font-weight: 700;
+    }
+    .panel {
+      background: white; border: 1px solid #ddd3c7; padding: 1.6rem; margin: 0 0 3rem;
+    }
+    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem; padding-bottom: 3rem; }
+    footer { background: var(--steel); color: #f3eee7; padding: 1.2rem 0; }
+    .menu { display: none; background: none; border: 0; }
+    @media (max-width: 760px) {
+      .grid { grid-template-columns: 1fr; }
+      .menu { display: inline-flex; }
+      nav { display: none; width: 100%; }
+      nav.open { display: flex; flex-direction: column; }
+      nav a { margin: 0.4rem 0; }
+      .nav { flex-wrap: wrap; }
+    }
+  </style>
+</head>
+<body>
+  <div class="ribbon">Free website preview for Youngs Auto Body Inc., made by Vanden-Heuvel Web Design. <a href="mailto:vandenheuvel.webdesign@gmail.com?subject=Youngs%20Auto%20Body%20preview">Request free edits or launch</a></div>
+  <header>
+    <div class="wrap nav">
+      <a class="logo" href="#top">Youngs Auto Body Inc.</a>
+      <button class="menu" type="button" aria-expanded="false" aria-controls="youngs-nav" aria-label="Open menu">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <nav id="youngs-nav">
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="hero" id="top">
+      <h1>Auto body shop in Trenton.</h1>
+      <p>Youngs Auto Body Inc. is located at 43 Hovey Ave. Call the shop or send an email to get in touch.</p>
+      <a class="phone" href="tel:+16095863810">(609) 586-3810</a>
+    </section>
+    <section class="panel" id="about">
+      <h2>About the shop</h2>
+      <p>Youngs Auto Body Inc. is an auto body shop in Trenton, New Jersey. The shop can be reached by phone or email using the details below.</p>
+    </section>
+    <section class="grid" id="contact">
+      <div class="panel">
+        <h2>Visit</h2>
+        <p>43 Hovey Ave<br>Trenton, NJ 08610-4427</p>
+      </div>
+      <div class="panel">
+        <h2>Contact</h2>
+        <p>Phone: <a href="tel:+16095863810">(609) 586-3810</a></p>
+        <p>Email: <a href="mailto:youngsautobodyinc@gmail.com">youngsautobodyinc@gmail.com</a></p>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap">Youngs Auto Body Inc. · Trenton, NJ</div></footer>
+  <script>
+    const btn = document.querySelector(".menu");
+    const nav = document.querySelector("#youngs-nav");
+    btn.addEventListener("click", () => {
+      const open = nav.classList.toggle("open");
+      btn.setAttribute("aria-expanded", String(open));
+    });
+  </script>
+</body>
+</html>

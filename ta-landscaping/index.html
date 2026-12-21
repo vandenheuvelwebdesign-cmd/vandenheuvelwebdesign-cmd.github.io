@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>T&amp;A Landscaping · Bergen County, NJ</title>
+  <meta name="description" content="T&amp;A Landscaping serves Franklin Lakes, Oakland, Wyckoff, Mahwah, Ramsey, and Midland Park. Weekly lawn service to paver installation. Free estimates.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cabin:wght@500;700&family=Mulish:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='16' fill='%232f5d34'/%3E%3Cpath d='M16 26c0-8 6-12 10-14-6 1-10 4-10 4S12 13 6 12c4 2 10 6 10 14z' fill='%23d7efb0'/%3E%3C/svg%3E">
+  <style>
+    :root {
+      --moss: #2f5d34;
+      --leaf: #4f8a45;
+      --meadow: #e7f2d8;
+      --soil: #5a4632;
+      --sky: #f4f8ee;
+      --ink: #1e3320;
+      --muted: #3f5a40;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    body { margin: 0; font-family: Mulish, sans-serif; background: var(--sky); color: var(--ink); line-height: 1.6; }
+    ::selection { background: #cfe6a8; }
+    :focus-visible { outline: 3px solid var(--leaf); outline-offset: 3px; }
+    a { color: var(--moss); }
+    .ribbon { background: #1d3b22; color: #e7f2d8; text-align: center; font-size: 0.86rem; padding: 0.55rem 1rem; }
+    .ribbon a { color: #d7efb0; }
+    .wrap { width: min(1080px, calc(100% - 2rem)); margin-inline: auto; }
+    header { background: var(--moss); color: white; }
+    .nav { display: flex; justify-content: space-between; align-items: center; min-height: 4.3rem; }
+    .logo { color: white; text-decoration: none; font-family: Cabin, sans-serif; font-weight: 700; font-size: 1.3rem; }
+    nav a { color: white; text-decoration: none; margin-left: 1rem; font-weight: 700; }
+    .hero {
+      background: #244828;
+      color: white; padding: 3.6rem 0 3.2rem;
+    }
+    h1, h2, h3 { font-family: Cabin, sans-serif; margin: 0; line-height: 1.1; }
+    h1 { font-size: clamp(2.4rem, 6vw, 4.4rem); max-width: 14ch; }
+    .hero p { max-width: 44ch; font-size: 1.12rem; }
+    .towns { display: flex; flex-wrap: wrap; gap: 0.5rem; padding: 1.6rem 0 0.4rem; }
+    .towns span {
+      background: white; color: var(--moss); border-radius: 999px; padding: 0.35rem 0.8rem; font-weight: 700; font-size: 0.92rem;
+    }
+    .offer { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem; padding: 2.6rem 0; }
+    .offer article { background: var(--meadow); padding: 1.4rem; border-radius: 1.2rem; }
+    .contact { background: white; padding: 2.4rem 1rem 3rem; }
+    .phones a { display: block; font-size: 1.25rem; font-weight: 700; text-decoration: none; margin: 0.3rem 0; }
+    footer { background: var(--soil); color: #f0e6d6; padding: 1.2rem 0; }
+    .menu { display: none; background: none; border: 0; color: white; }
+    @media (max-width: 800px) {
+      .offer { grid-template-columns: 1fr; }
+      .menu { display: inline-flex; }
+      nav { display: none; width: 100%; }
+      nav.open { display: flex; flex-direction: column; padding-bottom: 0.8rem; }
+      nav a { margin: 0.35rem 0; }
+      .nav { flex-wrap: wrap; }
+    }
+  </style>
+</head>
+<body>
+  <div class="ribbon">Free website preview for T&amp;A Landscaping, made by Vanden-Heuvel Web Design. <a href="mailto:vandenheuvel.webdesign@gmail.com?subject=T%26A%20Landscaping%20preview">Request free edits or launch</a></div>
+  <header>
+    <div class="wrap nav">
+      <a class="logo" href="#top">T&amp;A Landscaping</a>
+      <button class="menu" type="button" aria-expanded="false" aria-controls="ta-nav" aria-label="Open menu">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <nav id="ta-nav">
+        <a href="#services">Services</a>
+        <a href="#area">Service area</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <section class="hero" id="top">
+    <div class="wrap">
+      <h1>Lawn care to pavers in Bergen County.</h1>
+      <p>T&amp;A Landscaping offers weekly lawn service through paver installation, with free estimates.</p>
+    </div>
+  </section>
+  <section class="wrap" id="area">
+    <h2 style="padding-top:2rem">Towns served</h2>
+    <div class="towns">
+      <span>Franklin Lakes</span>
+      <span>Oakland</span>
+      <span>Wyckoff</span>
+      <span>Mahwah</span>
+      <span>Ramsey</span>
+      <span>Midland Park</span>
+    </div>
+  </section>
+  <section class="wrap offer" id="services">
+    <article>
+      <h2>Weekly lawn service</h2>
+      <p>Regular lawn service for homes in the towns listed above.</p>
+    </article>
+    <article>
+      <h2>Paver installation</h2>
+      <p>Paver installation.</p>
+    </article>
+    <article>
+      <h2>Free estimates</h2>
+      <p>Call or email to ask for a free estimate.</p>
+    </article>
+    <article>
+      <h2>Follow the work</h2>
+      <p>Facebook and Instagram: t_a_landscaping</p>
+    </article>
+  </section>
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <h2>Contact T&amp;A Landscaping</h2>
+      <p>A street address is not listed. The company serves Bergen County towns named above.</p>
+      <div class="phones">
+        <a href="tel:+12018197124">(201) 819-7124</a>
+        <a href="tel:+12017259008">(201) 725-9008</a>
+      </div>
+      <p>Email: <a href="mailto:tb.ad.landscaping@gmail.com">tb.ad.landscaping@gmail.com</a></p>
+    </div>
+  </section>
+  <footer><div class="wrap">T&amp;A Landscaping · Bergen County, NJ</div></footer>
+  <script>
+    const btn = document.querySelector(".menu");
+    const nav = document.querySelector("#ta-nav");
+    btn.addEventListener("click", () => {
+      const open = nav.classList.toggle("open");
+      btn.setAttribute("aria-expanded", String(open));
+    });
+  </script>
+</body>
+</html>

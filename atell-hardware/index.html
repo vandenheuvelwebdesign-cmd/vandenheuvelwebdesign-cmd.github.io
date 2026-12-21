@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Atell Hardware &amp; Services Inc. · Bed-Stuy, Brooklyn</title>
+  <meta name="description" content="Atell Hardware &amp; Services Inc. at 307 Malcolm X Blvd, Brooklyn. Hardware, locksmith, painting, roofing, and home repair. Call 718-484-8830.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%233b2a1f'/%3E%3Cpath d='M8 22V10h6l2 4h8v8H8z' fill='%23d4a054'/%3E%3C/svg%3E">
+  <style>
+    :root {
+      --walnut: #2c2118;
+      --iron: #3b2a1f;
+      --rust: #b5522a;
+      --brass: #d4a054;
+      --cream: #f3ead8;
+      --paper: #efe6d4;
+      --ink: #241910;
+      --muted: #5c4636;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Nunito Sans", sans-serif;
+      background: var(--paper);
+      color: var(--ink);
+      line-height: 1.55;
+    }
+    ::selection { background: var(--brass); color: var(--walnut); }
+    :focus-visible { outline: 3px solid var(--rust); outline-offset: 3px; }
+    a { color: var(--rust); }
+    .ribbon {
+      background: var(--walnut); color: var(--cream);
+      font-size: 0.86rem; padding: 0.55rem 1rem; text-align: center;
+    }
+    .ribbon a { color: var(--brass); }
+    .wrap { width: min(1080px, calc(100% - 2rem)); margin-inline: auto; }
+    header.shop {
+      background: #2a1d14;
+      color: var(--cream);
+      padding: 1.1rem 0 0;
+    }
+    .top {
+      display: flex; justify-content: space-between; align-items: center; gap: 1rem;
+    }
+    .mark { display: flex; align-items: center; gap: 0.7rem; text-decoration: none; color: var(--cream); }
+    .mark strong { font-family: Oswald, sans-serif; letter-spacing: 0.04em; font-size: 1.15rem; text-transform: uppercase; }
+    nav { display: flex; gap: 1rem; }
+    nav a { color: var(--cream); text-decoration: none; font-weight: 700; }
+    .hero {
+      display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 2rem;
+      padding: 2.8rem 0 2.4rem; align-items: end;
+    }
+    h1, h2, h3 { font-family: Oswald, sans-serif; text-transform: uppercase; letter-spacing: 0.03em; margin: 0; line-height: 1.05; }
+    h1 { font-size: clamp(2.6rem, 7vw, 5rem); }
+    h2 { font-size: clamp(1.8rem, 3vw, 2.3rem); }
+    h3 { font-size: 1.25rem; }
+    .hero p { max-width: 42ch; font-size: 1.12rem; }
+    .callbox {
+      background: var(--brass); color: var(--walnut); padding: 1.3rem 1.2rem;
+      border: 4px solid var(--walnut);
+    }
+    .callbox a { color: var(--walnut); font-family: Oswald, sans-serif; font-size: 1.8rem; text-decoration: none; }
+    .aisle {
+      background: var(--cream); border-block: 8px solid var(--iron);
+      padding: 2.4rem 1rem;
+    }
+    .aisle h2 { font-size: 2rem; margin-bottom: 1.2rem; }
+    .bins {
+      display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.8rem;
+    }
+    .bins article {
+      background: var(--paper); border: 2px solid #cbb892; padding: 1rem 1rem 1.1rem;
+      display: grid; grid-template-columns: auto 1fr; gap: 0.8rem; align-items: start;
+    }
+    .bins svg { width: 28px; height: 28px; color: var(--rust); }
+    .bins h3 { font-size: 1.15rem; }
+    .bins p { margin: 0.25rem 0 0; color: var(--muted); }
+    .visit {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; padding: 2.8rem 0;
+    }
+    .plate {
+      background: var(--iron); color: var(--cream); padding: 1.5rem;
+    }
+    .plate a { color: var(--brass); }
+    footer { background: var(--walnut); color: #e6d3b4; padding: 1.2rem 0; font-size: 0.92rem; }
+    .menu { display: none; background: none; border: 0; color: var(--cream); }
+    @media (max-width: 800px) {
+      .hero, .visit, .bins { grid-template-columns: 1fr; }
+      .menu { display: inline-flex; }
+      nav { display: none; width: 100%; flex-direction: column; padding-bottom: 0.8rem; }
+      nav.open { display: flex; }
+      .top { flex-wrap: wrap; }
+    }
+  </style>
+</head>
+<body>
+  <div class="ribbon">Free website preview for Atell Hardware &amp; Services Inc., made by Vanden-Heuvel Web Design. <a href="mailto:vandenheuvel.webdesign@gmail.com?subject=Atell%20Hardware%20preview">Request free edits or launch</a></div>
+  <header class="shop">
+    <div class="wrap top">
+      <a class="mark" href="#top">
+        <svg width="34" height="34" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" fill="#d4a054"/><path d="M7 21V11h7l2 3h9v7H7z" fill="#2c2118"/></svg>
+        <strong>Atell Hardware</strong>
+      </a>
+      <button class="menu" type="button" aria-expanded="false" aria-controls="shop-nav" aria-label="Open menu">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <nav id="shop-nav">
+        <a href="#services">Services</a>
+        <a href="#visit">Visit</a>
+        <a href="tel:+17184848830">Call</a>
+      </nav>
+    </div>
+    <div class="wrap hero" id="top">
+      <div>
+        <h1>Hardware and home services on Malcolm X Blvd.</h1>
+        <p>Atell Hardware &amp; Services Inc. is a full-service hardware shop in Bed-Stuy. The same counter handles locksmith work, painting, roofing, and remodeling.</p>
+      </div>
+      <div class="callbox">
+        <div>Call the shop</div>
+        <a href="tel:+17184848830">718-484-8830</a>
+        <div>Open Monday–Saturday</div>
+      </div>
+    </div>
+  </header>
+
+  <section class="aisle" id="services">
+    <div class="wrap">
+      <h2>What the shop handles</h2>
+      <div class="bins">
+        <article>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 20V8l8-4 8 4v12"/><path d="M9 20v-6h6v6"/></svg>
+          <div><h3>Hardware store</h3><p>A full-service hardware shop for neighborhood repairs and supplies.</p></div>
+        </article>
+        <article>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="8" cy="12" r="3"/><path d="M11 12h9v3h-3v3h-3v-3"/></svg>
+          <div><h3>Locksmith &amp; keys</h3><p>Locksmith service and key making.</p></div>
+        </article>
+        <article>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 14c4-8 12-8 16 0"/><path d="M8 14v6M16 14v6"/></svg>
+          <div><h3>Drain &amp; sewer</h3><p>Drain and sewer cleaning.</p></div>
+        </article>
+        <article>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 19l9-14 5 3-9 14H5z"/></svg>
+          <div><h3>Painting</h3><p>Painting for homes and properties.</p></div>
+        </article>
+        <article>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 12l9-8 9 8"/><path d="M6 11v9h12v-9"/></svg>
+          <div><h3>Roofing</h3><p>Roofing work.</p></div>
+        </article>
+        <article>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="4" y="6" width="16" height="12" rx="1"/><path d="M8 10h8M8 14h5"/></svg>
+          <div><h3>Bath &amp; kitchen</h3><p>Bath and kitchen work.</p></div>
+        </article>
+        <article>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 18c4-8 12-8 16 0"/><path d="M12 6v4"/></svg>
+          <div><h3>Waterproofing</h3><p>Waterproofing services.</p></div>
+        </article>
+        <article>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 18h16M6 18V8h4v10M14 18V6h4v12"/></svg>
+          <div><h3>Masonry</h3><p>Masonry work.</p></div>
+        </article>
+        <article>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 20V10l8-6 8 6v10"/><path d="M9 20v-5h6v5"/></svg>
+          <div><h3>Basement remodeling</h3><p>Basement remodeling.</p></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap visit" id="visit">
+    <div>
+      <h2>Find the shop</h2>
+      <p>307 Malcolm X Blvd<br>Brooklyn, NY 11233<br>Bedford-Stuyvesant</p>
+      <p>Hours: Monday–Saturday</p>
+    </div>
+    <div class="plate">
+      <h2>Reach Atell</h2>
+      <p>Phone: <a href="tel:+17184848830">718-484-8830</a></p>
+      <p>Email: <a href="mailto:atellhardwareBK@gmail.com">atellhardwareBK@gmail.com</a></p>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">Atell Hardware &amp; Services Inc. · 307 Malcolm X Blvd, Brooklyn, NY 11233</div>
+  </footer>
+  <script>
+    const btn = document.querySelector(".menu");
+    const nav = document.querySelector("#shop-nav");
+    btn.addEventListener("click", () => {
+      const open = nav.classList.toggle("open");
+      btn.setAttribute("aria-expanded", String(open));
+    });
+  </script>
+</body>
+</html>

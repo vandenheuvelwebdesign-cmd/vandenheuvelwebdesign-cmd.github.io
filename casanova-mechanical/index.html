@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Casanova Mechanical · Plumbing in Inwood, NY</title>
+  <meta name="description" content="Casanova Mechanical provides plumbing and 24/7 emergency service in Inwood, NY. Call (516) 960-2410.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;600;700&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b3a4a'/%3E%3Cpath d='M16 6c4 6 8 9 8 14a8 8 0 1 1-16 0c0-5 4-8 8-14z' fill='%237ad0e0'/%3E%3C/svg%3E">
+  <style>
+    :root {
+      --deep: #0b3a4a;
+      --tide: #146277;
+      --ice: #eef7f8;
+      --foam: #f7fcfd;
+      --alert: #b84312;
+      --ink: #12313a;
+      --muted: #3d5c66;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    body { margin: 0; font-family: Manrope, sans-serif; background: var(--foam); color: var(--ink); line-height: 1.6; }
+    ::selection { background: #b9e4ec; }
+    :focus-visible { outline: 3px solid var(--alert); outline-offset: 3px; }
+    a { color: var(--tide); }
+    .ribbon { background: #082c38; color: #d7eef2; text-align: center; font-size: 0.86rem; padding: 0.55rem 1rem; }
+    .ribbon a { color: #9fe0ea; }
+    .wrap { width: min(1100px, calc(100% - 2rem)); margin-inline: auto; }
+    .bar {
+      background: var(--alert); color: white; text-align: center; font-weight: 700;
+      padding: 0.55rem 1rem;
+    }
+    .bar a { color: white; }
+    header { background: var(--deep); color: white; }
+    .nav { display: flex; justify-content: space-between; align-items: center; min-height: 4.2rem; }
+    .logo { color: white; text-decoration: none; font-family: "Familjen Grotesk", sans-serif; font-weight: 700; font-size: 1.2rem; }
+    nav a { color: #d5eef2; text-decoration: none; margin-left: 1rem; font-weight: 600; }
+    .hero {
+      display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 2rem;
+      padding: 3.4rem 0 3rem; align-items: center;
+    }
+    h1, h2, h3 { font-family: "Familjen Grotesk", sans-serif; margin: 0; letter-spacing: -0.03em; line-height: 1.1; }
+    h1 { font-size: clamp(2.3rem, 5vw, 4rem); }
+    h2 { font-size: clamp(1.8rem, 3vw, 2.3rem); margin-bottom: 0.8rem; }
+    h3 { font-size: 1.25rem; }
+    .hero p { color: #d5eef2; max-width: 42ch; }
+    .phone-panel {
+      background: white; color: var(--deep); border-radius: 1.2rem; padding: 1.5rem;
+      box-shadow: 0 16px 36px rgba(0,0,0,.18);
+    }
+    .phone-panel .big { font-family: "Familjen Grotesk", sans-serif; font-size: 2rem; font-weight: 700; }
+    .phone-panel a { color: var(--alert); text-decoration: none; }
+    .services { padding: 3.2rem 0; }
+    .row {
+      display: grid; grid-template-columns: 220px 1fr; gap: 1rem;
+      padding: 1rem 0; border-bottom: 1px solid #cfe3e7;
+    }
+    .row h3 { font-size: 1.2rem; }
+    .row p { margin: 0; color: var(--muted); }
+    .hours {
+      background: var(--ice); padding: 2.6rem 1rem;
+    }
+    .hours-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+    .card { background: white; padding: 1.3rem; border-radius: 1rem; }
+    footer { background: var(--deep); color: #d5eef2; padding: 1.2rem 0; }
+    .menu { display: none; background: none; border: 0; color: white; }
+    @media (max-width: 800px) {
+      .hero, .hours-grid, .row { grid-template-columns: 1fr; }
+      .menu { display: inline-flex; }
+      nav { display: none; width: 100%; }
+      nav.open { display: flex; flex-direction: column; padding-bottom: 0.8rem; }
+      nav a { margin: 0.35rem 0; }
+      .nav { flex-wrap: wrap; }
+    }
+  </style>
+</head>
+<body>
+  <div class="ribbon">Free website preview for Casanova Mechanical, made by Vanden-Heuvel Web Design. <a href="mailto:vandenheuvel.webdesign@gmail.com?subject=Casanova%20Mechanical%20preview">Request free edits or launch</a></div>
+  <div class="bar">24/7 emergency plumbing · <a href="tel:+15169602410">(516) 960-2410</a></div>
+  <header>
+    <div class="wrap nav">
+      <a class="logo" href="#top">Casanova Mechanical</a>
+      <button class="menu" type="button" aria-expanded="false" aria-controls="casa-nav" aria-label="Open menu">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <nav id="casa-nav">
+        <a href="#services">Services</a>
+        <a href="#hours">Hours</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+    <div class="wrap hero" id="top">
+      <div>
+        <h1>Plumbing help in Inwood, day or night.</h1>
+        <p>Casanova Mechanical handles piping, drains, water heaters, sump pumps, and leak repair, with 24/7 emergency service.</p>
+      </div>
+      <div class="phone-panel">
+        <div>Call now</div>
+        <div class="big"><a href="tel:+15169602410">(516) 960-2410</a></div>
+        <p style="color:var(--muted);margin:0.6rem 0 0">175 Mott Avenue, Inwood, NY 11096</p>
+      </div>
+    </div>
+  </header>
+
+  <section class="wrap services" id="services">
+    <h2>Plumbing services</h2>
+    <div class="row"><h3>Piping</h3><p>Gas, water, and sewer piping.</p></div>
+    <div class="row"><h3>Sewer &amp; drain cleaning</h3><p>Clearing sewer and drain lines.</p></div>
+    <div class="row"><h3>Backflow</h3><p>Backflow service.</p></div>
+    <div class="row"><h3>Water heaters</h3><p>Water heater work.</p></div>
+    <div class="row"><h3>Sump pumps</h3><p>Sump pump service.</p></div>
+    <div class="row"><h3>Leak repair</h3><p>Finding and repairing leaks.</p></div>
+  </section>
+
+  <section class="hours" id="hours">
+    <div class="wrap hours-grid">
+      <div class="card">
+        <h2>Office hours</h2>
+        <p>Monday–Friday, 7:30 AM–4:00 PM</p>
+        <p>Emergency service is available 24/7.</p>
+      </div>
+      <div class="card" id="contact">
+        <h2>Contact</h2>
+        <p>175 Mott Avenue, Inwood, NY 11096</p>
+        <p><a href="tel:+15169602410">(516) 960-2410</a></p>
+        <p><a href="mailto:Casanovamech@gmail.com">Casanovamech@gmail.com</a></p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">Casanova Mechanical · Inwood, NY</div>
+  </footer>
+  <script>
+    const btn = document.querySelector(".menu");
+    const nav = document.querySelector("#casa-nav");
+    btn.addEventListener("click", () => {
+      const open = nav.classList.toggle("open");
+      btn.setAttribute("aria-expanded", String(open));
+    });
+  </script>
+</body>
+</html>
