@@ -317,7 +317,7 @@ body.nav-open { overflow: hidden; }
 
 .hero-sample-note {
   display: inline-block;
-  margin: 0 0 1rem;
+  margin: -0.35rem 0 0.85rem;
   padding: 0.34rem 0.7rem;
   border: 1px solid rgba(217, 179, 16, 0.75);
   background: rgba(7, 40, 62, 0.55);

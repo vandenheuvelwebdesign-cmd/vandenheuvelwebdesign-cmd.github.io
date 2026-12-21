@@ -672,7 +672,7 @@ a {
 
 .hero-sample-note {
   display: inline-block;
-  margin: 0 0 1.15rem;
+  margin: -0.25rem 0 0.95rem;
   padding: 0.34rem 0.8rem;
   border-radius: 999px;
   background: rgba(255, 255, 255, 0.16);

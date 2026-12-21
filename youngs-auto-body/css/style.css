@@ -300,14 +300,15 @@ body.nav-open { overflow: hidden; }
 #site-nav a { letter-spacing: 0.01em; }
 
 .hero-sample-note {
-  position: absolute;
-  left: 1.7rem;
-  bottom: 1.7rem;
-  z-index: 2;
-  margin: 0;
-  padding: 0.38rem 0.7rem;
-  background: rgba(84, 21, 21, 0.92);
-  color: var(--cream);
+  display: inline-block;
+  align-self: flex-start;
+  width: fit-content;
+  max-width: 100%;
+  margin: 0 0 0.9rem;
+  padding: 0.32rem 0.7rem;
+  background: var(--paper);
+  border: 1px solid var(--burgundy);
+  color: var(--burgundy-deep);
   font-size: 0.84rem;
   font-weight: 700;
 }
