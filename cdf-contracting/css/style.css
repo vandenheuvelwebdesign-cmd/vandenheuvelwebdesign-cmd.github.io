@@ -298,6 +298,30 @@ body.nav-open { overflow: hidden; }
 #site-nav a { letter-spacing: 0.01em; }
 .badge { letter-spacing: 0.02em; }
 
+.hero-sample-note {
+  display: inline-block;
+  margin: 0 0 1rem;
+  padding: 0.32rem 0.7rem;
+  border: 1px solid rgba(200, 161, 101, 0.85);
+  background: rgba(61, 42, 29, 0.55);
+  color: #f4eadc;
+  font-size: 0.86rem;
+  font-weight: 700;
+}
+
+.section-head:has(+ .photo-note) { margin-bottom: 0.95rem; }
+
+.photo-note {
+  margin: 0 0 1.6rem;
+  max-width: 68ch;
+  padding: 0.85rem 1rem;
+  background: var(--white);
+  border: 1px solid var(--line);
+  color: var(--ink);
+  font-weight: 650;
+  line-height: 1.45;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .reveal, .js .reveal { opacity: 1; transform: none; transition: none; }
