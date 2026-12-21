@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>M. USA Auto · Brooklyn auto repair</title>
+  <meta name="description" content="M. USA Auto at 1039 39th Street, Brooklyn. Foreign and domestic repair, NYS inspection, towing, oil change, tune-up, and wheel alignment. Ask for Musa.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700&family=Bebas+Neue&display=swap" rel="stylesheet">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23111111'/%3E%3Cpath d='M6 20l3-8h14l3 8H6z' fill='%23f2c230'/%3E%3C/svg%3E">
+  <style>
+    :root {
+      --black: #111111;
+      --asphalt: #1c1c1c;
+      --red: #d3121a;
+      --yellow: #f2c230;
+      --paper: #e8edf1;
+      --ink: #161616;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    body { margin: 0; font-family: Barlow, sans-serif; background: var(--paper); color: var(--ink); }
+    ::selection { background: var(--yellow); }
+    :focus-visible { outline: 3px solid var(--red); outline-offset: 3px; }
+    a { color: var(--red); }
+    .ribbon { background: #000; color: #eee; text-align: center; font-size: 0.86rem; padding: 0.55rem 1rem; }
+    .ribbon a { color: var(--yellow); }
+    .hazard {
+      height: 10px;
+      background: var(--yellow);
+    }
+    .wrap { width: min(1120px, calc(100% - 2rem)); margin-inline: auto; }
+    header { background: var(--black); color: white; }
+    .nav { display: flex; justify-content: space-between; align-items: center; min-height: 4.4rem; }
+    .logo { color: white; text-decoration: none; font-family: "Bebas Neue", sans-serif; font-size: 2rem; letter-spacing: 0.04em; }
+    nav a { color: white; text-decoration: none; margin-left: 1rem; font-weight: 700; text-transform: uppercase; font-size: 0.9rem; }
+    .hero {
+      background: #161616;
+      color: white; padding: 3.5rem 0 3rem;
+    }
+    h1, h2, h3 { font-family: "Bebas Neue", sans-serif; letter-spacing: 0.04em; margin: 0; line-height: 0.95; }
+    h1 { font-size: clamp(3.2rem, 9vw, 6.4rem); }
+    .hero p { max-width: 40ch; font-size: 1.15rem; }
+    .cta {
+      display: inline-block; margin-top: 1rem; background: var(--red); color: white;
+      text-decoration: none; padding: 0.8rem 1.2rem; font-weight: 700; text-transform: uppercase;
+    }
+    .tickets { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; padding: 2.6rem 0; }
+    .tickets article {
+      background: white; border-top: 8px solid var(--red); padding: 1.1rem;
+      box-shadow: 0 10px 24px rgba(0,0,0,.08);
+    }
+    .tickets h3 { font-size: 1.7rem; }
+    .bay {
+      background: var(--asphalt); color: white; padding: 2.6rem 1rem;
+    }
+    .bay-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; }
+    .bay a { color: var(--yellow); }
+    footer { background: #000; color: #ccc; padding: 1.1rem 0; }
+    .menu { display: none; background: none; border: 0; color: white; }
+    @media (max-width: 800px) {
+      .tickets, .bay-grid { grid-template-columns: 1fr; }
+      .menu { display: inline-flex; }
+      nav { display: none; width: 100%; }
+      nav.open { display: flex; flex-direction: column; padding-bottom: 0.8rem; }
+      nav a { margin: 0.35rem 0; }
+      .nav { flex-wrap: wrap; }
+    }
+  </style>
+</head>
+<body>
+  <div class="ribbon">Free website preview for M. USA Auto, made by Vanden-Heuvel Web Design. <a href="mailto:vandenheuvel.webdesign@gmail.com?subject=M.%20USA%20Auto%20preview">Request free edits or launch</a></div>
+  <div class="hazard" aria-hidden="true"></div>
+  <header>
+    <div class="wrap nav">
+      <a class="logo" href="#top">M. USA Auto</a>
+      <button class="menu" type="button" aria-expanded="false" aria-controls="musa-nav" aria-label="Open menu">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <nav id="musa-nav">
+        <a href="#services">Services</a>
+        <a href="#visit">Visit</a>
+        <a href="tel:+17184353575">Call Musa</a>
+      </nav>
+    </div>
+  </header>
+  <section class="hero" id="top">
+    <div class="wrap">
+      <h1>Foreign &amp; domestic repair in Brooklyn.</h1>
+      <p>M. USA Auto is at 1039 39th Street. Call and ask for Musa.</p>
+      <a class="cta" href="tel:+17184353575">(718) 435-3575</a>
+    </div>
+  </section>
+  <div class="hazard" aria-hidden="true"></div>
+
+  <section class="wrap" id="services">
+    <h2 style="font-size:2.6rem;padding-top:2.2rem">Garage services</h2>
+    <div class="tickets">
+      <article><h3>Auto repair</h3><p>Foreign and domestic car repair.</p></article>
+      <article><h3>NYS inspection</h3><p>New York State inspection.</p></article>
+      <article><h3>Towing</h3><p>Towing service.</p></article>
+      <article><h3>Oil change</h3><p>Oil change service.</p></article>
+      <article><h3>Tune-up</h3><p>Tune-up service.</p></article>
+      <article><h3>Wheel alignment</h3><p>Wheel alignment.</p></article>
+    </div>
+  </section>
+
+  <section class="bay" id="visit">
+    <div class="wrap bay-grid">
+      <div>
+        <h2 style="font-size:2.4rem">The shop</h2>
+        <p>1039 39th Street<br>Brooklyn, NY 11219</p>
+      </div>
+      <div>
+        <h2 style="font-size:2.4rem">Ask for Musa</h2>
+        <p>Phone: <a href="tel:+17184353575">(718) 435-3575</a></p>
+        <p>Email: <a href="mailto:M.USAAUTO2@GMAIL.COM">M.USAAUTO2@GMAIL.COM</a></p>
+      </div>
+    </div>
+  </section>
+  <footer><div class="wrap">M. USA Auto · Brooklyn, NY</div></footer>
+  <script>
+    const btn = document.querySelector(".menu");
+    const nav = document.querySelector("#musa-nav");
+    btn.addEventListener("click", () => {
+      const open = nav.classList.toggle("open");
+      btn.setAttribute("aria-expanded", String(open));
+    });
+  </script>
+</body>
+</html>
