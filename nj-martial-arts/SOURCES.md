@@ -28,5 +28,5 @@ An extra Yelp excerpt via MapQuest (Angie V.) was recorded in research and is no
 - Business website: https://njmasckarate.weebly.com/
 - Address: site shows “266 (R) Wanaque Avenue, Pompton Lakes, NJ”; directories give 266R Wanaque Ave, Pompton Lakes, NJ 07442
 - Class schedule updated 3/17/18 on the business site; may be outdated
-- Directory hours from MapQuest / LocalityBiz / BusinessYab; unverified; MapQuest shows Saturday starting 11 AM
+- Directory hours from MapQuest / LocalityBiz / BusinessYab were unverified and are not shown as confirmed times; the preview hours table says “Hours TBD (owner to confirm).” Class schedule remains from the business site.
 - Map embed: `https://www.google.com/maps?q=NJMASC+Karate+266R+Wanaque+Ave+Pompton+Lakes+NJ+07442&output=embed`

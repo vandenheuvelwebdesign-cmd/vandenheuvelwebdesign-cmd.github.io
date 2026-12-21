@@ -5,7 +5,7 @@ Preview site for Vanden-Heuvel Web Design. Facts come from the business website 
 ## Business facts
 - Name, address, phone, email, products, and services: https://atellhardwarebk.weebly.com/
 - Address used: 307 Malcolm X Blvd, Brooklyn, NY 11233 (the shop’s own site). Some third-party listings show 302.
-- Hours: own site says “MON - SAT. CLOSED SUNDAY.” with no times. MapQuest’s 9 am–6 pm listing is unverified.
+- Hours: own site says “MON - SAT. CLOSED SUNDAY.” with no times. MapQuest’s 9 am–6 pm listing is unverified. The preview table uses “Open — hours TBD (owner to confirm)” for Monday–Saturday and “Closed” for Sunday.
 
 ## Photos
 | File | Credit | Source |

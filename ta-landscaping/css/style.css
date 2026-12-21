@@ -135,6 +135,12 @@ a {
   color: var(--primary);
 }
 
+.site-nav a.btn-call,
+.site-nav a.btn-call:hover,
+.site-nav a.btn-call:focus-visible {
+  color: #ffffff;
+}
+
 .nav-toggle {
   display: none;
   border: 0;

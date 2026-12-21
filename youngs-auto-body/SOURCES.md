@@ -3,7 +3,7 @@
 ## Business facts
 - Name, address, phone, fax, email, story, and services: https://youngsautobodyinc.weebly.com/
 - Address: 43 Hovey Ave, Trenton, NJ 08610-4427
-- Hours: none on the business site. Third-party listings conflict, so the page says “Call for hours.”
+- Hours: none on the business site. Third-party listings conflict, so the page says “Hours TBD (owner to confirm).”
 - Antique/classic restoration is shown on the picture page; the own site gives no itemized service list.
 
 ## Photos
